@@ -20,11 +20,9 @@ If aren't including sStory into a pre-existing site or CMS, you can rename and m
 
 #### Custom Installation
 
-You will need to sStory itself (both JS and CSS), as well as *3rdparty.min.js* which contains all of the 3rd party JS files combined and minified. The maps also default to using [Stamen map tiles](http://maps.stamen.com/#watercolor/12/37.7706/-122.3782), which you will need to include if you will be using any map sections. 
-
+You will need to sStory itself (both JS and CSS), as well as *3rdparty.min.js* which contains all of the 3rd party JS files combined and minified.
 ```
 <script src="lib/js/3rdparty.min.js" type="text/javascript" charset="utf-8"></script>
-<script src="http://maps.stamen.com/js/tile.stamen.js?v1.2.4" type="text/javascript"></script>  
 <script src="lib/js/sstory.js" type="text/javascript" charset="utf-8"></script>
 <link rel="stylesheet" href="lib/styles/style.css" type="text/css" media="screen" title="sStory Styles" charset="utf-8">
 ```
