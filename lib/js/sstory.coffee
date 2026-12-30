@@ -315,7 +315,9 @@ class sStory
             scrollWheelZoom: false
         }).setView(latLon, zoom)
 
-        layer = new L.StamenTileLayer("toner-lite");
+        layer = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+        })
         map.addLayer(layer);
 
         # Create the circle that marks the point on the map
@@ -341,7 +343,7 @@ class sStory
     # Make a request to geocode a location
     # returns the jQuery AJAX call to avoid callback craziness
   	#console.log("Location", location)
-  	baseUrl = "http://open.mapquestapi.com/nominatim/v1/search.php?format=json"
+  	baseUrl = "https://nominatim.openstreetmap.org/search?format=json"
   	addr = "&q="+location
 
   	url = encodeURI(baseUrl + addr + "&addressdetails=1&limit=1")
